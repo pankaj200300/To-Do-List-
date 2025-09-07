@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #0d1117;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px;
+    }
+
+    .todo-container {
+      width: 400px;
+      background: #161b22;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 255, 0, 0.3);
+    }
+
+    .todo-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #00ff00;
+    }
+
+    .input-section {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .input-section input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .input-section button {
+      padding: 10px 16px;
+      background: #00ff00;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .input-section button:hover {
+      background: #03c903;
+    }
+
+    ul {
+      list-style: none;
+      max-height: 300px;
+      overflow-y: auto;
+      padding-right: 5px;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #21262d;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    li:hover {
+      background: #2d333b;
+    }
+
+    .task-text {
+      flex: 1;
+    }
+
+    .delete-btn {
+      margin-left: 10px;
+      background: crimson;
+      color: #fff;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .delete-btn:hover {
+      background: darkred;
+    }
+  </style>
+</head>
+<body>
+  <div class="todo-container">
+    <h2>My To-Do App ✅</h2>
+
+    <!-- Input section -->
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Enter new task...">
+      <button id="addTaskBtn">Add</button>
+    </div>
+
+    <!-- Tasks list -->
+    <ul id="taskList">
+      <!-- Yaha pe JavaScript se tasks add honge -->
+    </ul>
+  </div>
+  <script src="demo.js"></script>
+</body>
+</html>
